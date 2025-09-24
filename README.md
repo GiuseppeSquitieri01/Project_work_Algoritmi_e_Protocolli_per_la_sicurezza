@@ -42,7 +42,8 @@ python3 final_implementation_CYBERCERBERO.py
 
 ---
 
-##Authors
+## Authors
+
 Giuseppe Marotta
 Gaetano Rea
 Giuseppe Squitieri
