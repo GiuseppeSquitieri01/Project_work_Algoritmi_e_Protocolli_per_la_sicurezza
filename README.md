@@ -1,49 +1,46 @@
-# Project_work_Algoritmi_e_Protocolli_per_la_sicurezza
 # CyberCerbero 🔐
 
-**Project Work - Algoritmi e Protocolli per la Sicurezza**  
-Università degli Studi di Salerno - A.A. 2023/2024  
+**Project Work - Algorithms and Protocols for Security**  
+University of Salerno - A.Y. 2023/2024  
 
-## 📌 Descrizione
-CyberCerbero è un progetto che implementa un sistema di **gestione e verifica di credenziali digitali** basato su:
-- **CIE (Carta d’Identità Elettronica)** come strumento di autenticazione.
-- **Merkle Tree** per la validazione delle credenziali.
-- **Protocolli crittografici** (RSA, ECDSA, TLS 1.3, Zero-Knowledge Schnorr) per garantire **confidenzialità, integrità, trasparenza ed efficienza**.
+## 📌 Description
+CyberCerbero is a project that implements a system for **managing and verifying digital credentials**, based on:
+- **CIE (Electronic Identity Card)** as an authentication tool.  
+- **Merkle Tree** for credential validation.  
+- **Cryptographic protocols** (RSA, ECDSA, TLS 1.3, Zero-Knowledge Schnorr) to ensure **confidentiality, integrity, transparency, and efficiency**.  
 
-Obiettivo del progetto: simulare un’infrastruttura sicura per l’autenticazione degli utenti e l’accesso a servizi online, rispettando standard di **cybersecurity e privacy**.
-
----
-
-## 🛠️ Funzionalità principali
-- Generazione di **chiavi RSA** e certificati X.509 tramite OpenSSL.  
-- **Firma digitale e verifica** di messaggi e credenziali.  
-- **Costruzione e validazione di Merkle Tree** per associare credenziali, periodo di validità e ID.  
-- **Simulazione del rilascio credenziali** da parte di una Certification Authority (CA).  
-- **Autenticazione utente-servizio** con verifica delle firme.  
-- Gestione **PIN della CIE** per prevenire accessi non autorizzati.  
+The goal of the project is to simulate a secure infrastructure for user authentication and online service access, following modern **cybersecurity and privacy** standards.  
 
 ---
 
-## 📂 Struttura del repository
-- `Final_Report_CYBERCERBERO.pdf` → Relazione completa con modello, threat model, protocolli e analisi di sicurezza.  
-- `final_implementation_CYBERCERBERO.py` → Implementazione Python con gestione chiavi, certificati, firme e Merkle Tree.  
+## 🛠️ Main Features
+- Generation of **RSA key pairs** and X.509 certificates via OpenSSL.  
+- **Digital signature and verification** of messages and credentials.  
+- **Merkle Tree construction and validation** to bind credentials, validity period, and user ID.  
+- **Simulation of credential issuance** by a Certification Authority (CA).  
+- **User–service authentication** with signature verification.  
+- **PIN management for CIE** to prevent unauthorized access.  
 
 ---
 
-## ▶️ Esecuzione
-Requisiti: **Python 3** e **OpenSSL** installati.  
+## 📂 Repository Structure
+- `Final_Report_CYBERCERBERO.pdf` → Full report including system model, threat model, protocols, and security analysis.  
+- `final_implementation_CYBERCERBERO.py` → Python implementation with key management, certificates, digital signatures, and Merkle Tree validation.  
+
+---
+
+## ▶️ Run Instructions
+Requirements: **Python 3** and **OpenSSL** installed.  
 
 ```bash
-# Clona il repository
-git clone https://github.com/tuo-username/CyberCerbero.git
+# Clone the repository
+git clone https://github.com/your-username/CyberCerbero.git
 cd CyberCerbero
 
-# Avvia il programma
+# Run the program
 python3 final_implementation_CYBERCERBERO.py
-👨‍💻 Autori
+
+👨‍💻 Authors
 Giuseppe Marotta
-
 Gaetano Rea
-
 Giuseppe Squitieri
-
